@@ -1,0 +1,26 @@
+<svg width="200" height="60" viewBox="0 0 200 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- Logo symbol -->
+  <circle cx="30" cy="30" r="24" fill="url(#gradient)" stroke="#F59E0B" stroke-width="2"/>
+  <circle cx="35" cy="25" r="6" fill="#D97706" stroke="#FFFFFF" stroke-width="2"/>
+  
+  <!-- Logo text -->
+  <text x="60" y="38" font-family="Arial, sans-serif" font-weight="bold" font-size="32" fill="#78350F">
+    ADVIKAAN
+  </text>
+  <text x="185" y="38" font-family="Arial, sans-serif" font-weight="bold" font-size="32" fill="#4B5563">
+    I
+  </text>
+  
+  <!-- Tagline -->
+  <text x="60" y="55" font-family="Arial, sans-serif" font-size="12" fill="#6B7280">
+    FOODS PVT LTD
+  </text>
+  
+  <!-- Gradient definition -->
+  <defs>
+    <linearGradient id="gradient" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B" />
+      <stop offset="100%" stop-color="#B45309" />
+    </linearGradient>
+  </defs>
+</svg>
